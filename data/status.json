@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T15:27:15Z",
+  "generated_at": "2026-12-17T19:54:37Z",
   "monitors": [
     {
       "id": "blog",
@@ -17,9 +17,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 266,
+      "response_ms": 194,
       "error": null,
-      "last_check": "2026-12-17T15:27:15Z"
+      "last_check": "2026-12-17T19:54:37Z"
     },
     {
       "id": "li",
@@ -37,9 +37,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 235,
+      "response_ms": 254,
       "error": null,
-      "last_check": "2026-12-17T15:27:15Z"
+      "last_check": "2026-12-17T19:54:37Z"
     },
     {
       "id": "bl",
@@ -57,9 +57,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 451,
+      "response_ms": 178,
       "error": null,
-      "last_check": "2026-12-17T15:27:15Z"
+      "last_check": "2026-12-17T19:54:37Z"
     },
     {
       "id": "tools",
@@ -77,9 +77,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 281,
+      "response_ms": 159,
       "error": null,
-      "last_check": "2026-12-17T15:27:15Z"
+      "last_check": "2026-12-17T19:54:37Z"
     },
     {
       "id": "pan",
@@ -97,9 +97,9 @@
       ],
       "ok": true,
       "http_status": 200,
-      "response_ms": 863,
+      "response_ms": 878,
       "error": null,
-      "last_check": "2026-12-17T15:27:15Z"
+      "last_check": "2026-12-17T19:54:37Z"
     }
   ],
   "events": [
